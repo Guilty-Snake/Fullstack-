@@ -15,6 +15,15 @@ body {
 	color: var(--text);
 	background: var(--bg);
 }
+.category {
+	display: inline-block;
+	padding: 0.6rem 1.25rem;
+	background: #6366F1;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 12px;
+	transition: opacity 0.2s;
+}
 figure img {
 	width: 100%;
 }
@@ -99,10 +108,21 @@ aside {
 	border-left: 4px solid var(--accent);
 	padding: 1rem;
 }
-.cards {
+.course-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
 	gap: 1rem;
+	align-items: stretch;
+}
+
+.course-grid .card {
+	display: flex;
+	flex-direction: column;
+}
+
+.course-grid .category {
+	margin-top: auto;
+	align-self: flex-start;
 }
 .card {
 	background: #fff;
