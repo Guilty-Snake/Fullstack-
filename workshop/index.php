@@ -1,6 +1,5 @@
 <?php
 require_once 'functions.php';
-require_once 'functions.php'; // test: no "already defined" error; remove after testing
 
 $featuredCourses = [
 	[
